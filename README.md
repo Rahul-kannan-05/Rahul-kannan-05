@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile.svg" width="100%" alt="Rahul K — Cloud and DevOps Engineering. Animated portrait, engineering ID card, projects, GitHub activity, technical stack and contact information." />
+<img src="https://raw.githubusercontent.com/Rahul-kannan-05/Rahul-kannan-05/main/profile.svg?v=9036e644" width="100%" alt="Rahul K — Cloud and DevOps Engineering. Animated portrait, engineering ID card, projects, GitHub activity, technical stack and contact information." />
 
 <img src="https://skillicons.dev/icons?i=aws,terraform,azure,docker,kubernetes,jenkins,githubactions,nginx,linux,python,bash,git,mysql&theme=dark&perline=7" alt="Cloud and DevOps stack icons"/><br/>
 
