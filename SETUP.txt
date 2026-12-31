@@ -1,0 +1,12 @@
+RAHUL K — PALE CYAN PROFILE MAKEOVER
+
+Use the profile repository Rahul-kannan-05/Rahul-kannan-05, NOT your portfolio website repository.
+
+1. Extract all files. Keep README.md, profile.svg, build_profile.py, refresh_stats.py, assets/ and .github/ at repository root. The hidden workflow folder must be uploaded too.
+2. Commit and push to main. Do not remove unrelated files or user changes. The updated README uses the single profile.svg at the root.
+3. Actions → Refresh profile dashboard → Run workflow. If the repository blocks automated write access, check Settings → Actions → General → Workflow permissions (contents: write is requested in the YAML).
+4. It refreshes every day at 08:00 IST. Counts and contributions are fetched from GitHub; unavailable metrics are not invented. Forks chart builds from daily snapshots and needs at least two dates. The graph may appear empty until the first successful run.
+5. If the profile is cached, wait and refresh. Links beneath the SVG are clickable.
+6. Edit assets/hero.svg or assets/about.svg, then run python build_profile.py to regenerate the full profile. Do not edit the generated profile.svg directly if you want changes to survive the workflow.
+7. Upload via GitHub Web: existing individual files can be replaced via Add file → Upload files. For folders, use a local clone and git add the listed files; alternatively create the exact path via Add file → Create new file.
+The portrait is embedded in the SVG; it becomes public when published. No API key required beyond GitHub Actions' built-in token. 
